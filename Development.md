@@ -1,6 +1,4 @@
-## Development
-
-**Run locally**
+## Run locally
 
 ```bash
 npm install
@@ -9,7 +7,7 @@ npm run dev
 
 Then open the URL shown in terminal (e.g., `http://localhost:5173`).
 
-**Access on same Wi-Fi (optional)**
+## Access on same Wi-Fi (optional)
 
 ```bash
 npm run dev -- --host
